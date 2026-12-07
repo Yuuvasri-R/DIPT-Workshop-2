@@ -153,7 +153,7 @@ cap.release()
 cv2.destroyAllWindows()
 ```
 ## Output
-<img width="1402" height="1122" alt="Object Detected_ Dewy Red Rose" src="https://github.com/user-attachments/assets/d92ac2ac-91fa-4dfe-b332-96b20ac6c672" />
+<img width="1448" height="1086" alt="Object Detection_ Mobile Phone" src="https://github.com/user-attachments/assets/25b599cf-23b3-4f37-91a0-19efe0c55890" />
 
 ## Result
 The laptop camera was successfully accessed using OpenCV, and an image was captured after 5 seconds. The captured image was then processed using the YOLOv8 object detection model. YOLOv8 successfully detected the object present in the image and displayed it with a bounding box and label. Thus, the experiment successfully demonstrated object detection using a laptop camera and YOLOv8.
